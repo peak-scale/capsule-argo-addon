@@ -324,7 +324,7 @@ helm:
 	$(call go-install-tool,$(HELM),helm.sh/helm/v4/cmd/helm@$(HELM_VERSION))
 
 KO           := $(LOCALBIN)/ko
-KO_VERSION   := v0.19.1
+KO_VERSION   := v0.19.2
 KO_LOOKUP    := google/ko
 ko:
 	@test -s $(KO) && go version -m $(KO) | grep -q $(KO_VERSION) || \
